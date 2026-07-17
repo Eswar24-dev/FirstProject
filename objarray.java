@@ -12,6 +12,8 @@ public class objarray
         s1.rollno=315;
         s1.name="eswar";
         s1.marks=99;
+        System.out.println("I");
+        System.out.println("I");
 
         Student s2=new Student();
         s2.rollno=316;
